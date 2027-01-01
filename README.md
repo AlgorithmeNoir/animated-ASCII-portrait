@@ -20,6 +20,10 @@ Follow [@aiwithaarzoo](https://www.instagram.com/aiwithaarzoo/) on Instagram for
 
 That's the whole portrait, live in your browser. Read on to make it permanent and fine-tune it.
 
+The embedded demo also includes **“Teri Nazron Ke Sadke”** by Wajhi Farooki and Tarun Sharma.
+Playback starts automatically when the browser permits it; otherwise, use the YouTube player
+controls or open the track in YouTube Music. The player loads from YouTube.
+
 ## 2. Make it permanent (so it opens straight to your portrait)
 
 Browsers can't read the pixels of a local image file on their own, so a tiny script bakes
