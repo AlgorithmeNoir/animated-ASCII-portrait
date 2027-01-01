@@ -103,11 +103,15 @@ In `animated-ascii.js` you can also change:
 
 ## Share your portrait
 
+- **Share the app online:** [open the live site](https://algorithmenoir.github.io/animated-ASCII-portrait/).
+  The GitHub Pages workflow in your fork redeploys the site on pushes to `main`.
+- **Public portrait:** the photo embedded in `portrait.js` is published with the site, so
+  anyone can view or download it.
 - **Privately:** zip the folder (including `my-portrait.js`) and send it. The receiver just
   double-clicks `index.html`.
-- **As a public web page (GitHub Pages):** only if you're happy for your photo to be public,
-  delete the `my-portrait.js` line from `.gitignore`, commit it, push to GitHub, then go to
-  *Settings → Pages* and deploy from the main branch.
+
+When visitors choose a photo on the online site, it is processed in their browser and is not
+uploaded.
 
 ## Files
 
@@ -116,7 +120,7 @@ In `animated-ascii.js` you can also change:
 | `index.html` | The page |
 | `style.css` | Layout, welcome screen and messages |
 | `animated-ascii.js` | Everything else: photo → characters, animation, interaction (commented) |
-| `portrait.js` | Default settings, no photo (safe to commit) |
+| `portrait.js` | Default settings and the portrait published on the live demo |
 | `my-portrait.js` | *Created by you*: your photo + settings (git-ignored) |
 | `tools/embed-photo.js` | Bakes a photo into `my-portrait.js` |
 
